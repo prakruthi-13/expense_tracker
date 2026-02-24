@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel ="stylesheet" href ="style.css">
+</head>
+<body>
+    <div class ="container">
+        <h1>Expense Tracker</h1>
+        <input id ="income-input" type ="number" placeholder="enter monthly income">
+        <button id ="set-income-btn">Set Income</button>
+        <h3>Monthly Income: ₹ <span id="income">0</span></h3>
+        
+        <input id ="expense-input" type ="text" placeholder="enter expense name">
+         <input id ="amount-input" type ="number" placeholder="enter amount">
+         <button id ="add-expense-btn">Add Expense</button>
+   <h3>Total Expenses: ₹ <span id="total">0</span></h3>
+   <h3>Remaining: ₹ <span id="remaining">0</span></h3>
+
+    <ul id="expenseList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
